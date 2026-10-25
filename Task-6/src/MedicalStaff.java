@@ -8,4 +8,11 @@ public abstract class MedicalStaff {
         this.department = department;
         this.workingHours = workingHours;
     }
+    public void displayInfo() {
+        System.out.println("Employee ID: " + employeeID);
+        System.out.println("Department: " + department);
+        System.out.println("Working Hours: " + workingHours);
+    }
+
+    public abstract void performDuty();
 }
