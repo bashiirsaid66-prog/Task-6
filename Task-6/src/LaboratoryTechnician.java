@@ -4,3 +4,8 @@ public class LaboratoryTechnician extends MedicalStaff {
                                 int workingHours) {
         super(employeeID, department, workingHours);
     }
+    @Override
+    public void performDuty() {
+        System.out.println("Duty: Conducting laboratory tests on samples.");
+    }
+}
