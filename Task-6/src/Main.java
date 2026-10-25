@@ -12,5 +12,25 @@ public class Main {
 
         MedicalStaff technician =
                 new LaboratoryTechnician("L104", "Laboratory", 8);
+        System.out.println("MUKONO HOSPITAL STAFF");
+        System.out.println("=====================");
+
+        doctor.displayInfo();
+        doctor.performDuty();
+
+        System.out.println();
+
+        nurse.displayInfo();
+        nurse.performDuty();
+
+        System.out.println();
+
+        pharmacist.displayInfo();
+        pharmacist.performDuty();
+
+        System.out.println();
+
+        technician.displayInfo();
+        technician.performDuty();
     }
 }
